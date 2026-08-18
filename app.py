@@ -6,7 +6,7 @@ from PIL import Image
 import torchvision.transforms as transforms
 
 app = Flask(__name__)
-MODEL_PATH = "mnist_cnn_pytorch_final(2).pth"
+MODEL_PATH = "mnist_cnn_pytorch_final.pth"
 DEVICE = torch.device("cpu")
 
 class MNISTCNN(nn.Module):
